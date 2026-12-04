@@ -1,0 +1,6 @@
+{
+  "name": "Aplikasi Lembar Rekomendasi Visual dan Persetujuan Servis",
+  "description": "Sistem inspeksi visual komponen, tur penjelasan 1 menit, penyusunan estimasi biaya, persetujuan servis digital, dan riwayat kesepakatan untuk bengkel kendaraan bermotor.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
